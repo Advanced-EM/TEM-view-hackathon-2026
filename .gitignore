@@ -1,0 +1,6 @@
+secrets/
+__pycache__/
+.ipynb_checkpoints/
+results.json
+challenges/*/data/*.big
+.DS_Store
